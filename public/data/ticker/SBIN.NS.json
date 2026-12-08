@@ -1,42 +1,42 @@
 {
   "meta": {
     "ticker": "SBIN.NS",
-    "last_updated": "2026-12-04T19:29:54+00:00",
+    "last_updated": "2026-12-08T00:24:45+00:00",
     "data_source": "yfinance"
   },
   "metrics": {
-    "spot_price": 1126.9000244140625,
+    "spot_price": 1129.800048828125,
     "vix_latest": 15.0,
-    "amihud_latest": 7.711498505628935e-13,
-    "lambda_latest": 1.4727009144841262e-06,
-    "mfc_latest": 4.940590219119652e-06,
-    "vol_zscore_latest": -0.7449165386594296,
-    "volatility_latest": 0.017473188988663662,
-    "liquidity_depth_proxy": 0.8004911836619306,
-    "trade_sizing_multiplier": 0.9524103153082184,
-    "coordinated_flow": 0.8021086581861805,
+    "amihud_latest": 3.174730575310584e-13,
+    "lambda_latest": 1.3394615194958166e-06,
+    "mfc_latest": 4.78854706600453e-06,
+    "vol_zscore_latest": -1.145623824296354,
+    "volatility_latest": 0.01679305787954504,
+    "liquidity_depth_proxy": 0.7983014375023968,
+    "trade_sizing_multiplier": 0.9538748540364642,
+    "coordinated_flow": 0.6245127169588416,
     "verdict": {
-      "timestamp": "2026-12-04T19:29:54+00:00",
-      "direction": "NEUTRAL",
-      "points": 0,
-      "error": 9.85,
-      "confidence": 0.25,
-      "score": 0.0074,
+      "timestamp": "2026-12-08T00:24:45+00:00",
+      "direction": "DOWN",
+      "points": 4.27,
+      "error": 9.49,
+      "confidence": 0.53,
+      "score": -0.2997,
       "components": {
-        "momentum": 0.0509,
-        "flow": 0.3809,
-        "liquidity": -0.601,
-        "impact_cost": -0.1369,
+        "momentum": -0.5915,
+        "flow": 0.3025,
+        "liquidity": -0.5966,
+        "impact_cost": -0.1313,
         "volatility_scale": 0.75,
         "ml_regime_contribution": 0.0,
         "ml_slippage_contribution": 0.0
       },
-      "explanation": "Aggregated momentum + flow produce a mild neutral bias. Recommended: reduce size and wait for better conditions.",
+      "explanation": "Aggregated momentum + flow produce a moderate down bias. Recommended: slice into 3 TWAPs.",
       "data_quality": "GOOD",
       "n_samples": {
-        "slippage": 5412,
-        "monte": 5412,
-        "features": 5412
+        "slippage": 5413,
+        "monte": 5413,
+        "features": 5413
       },
       "ml_enhanced": false,
       "version": "verdict_v1",
@@ -54,28 +54,13 @@
     },
     "ml_regime_label": 0,
     "ml_regime_prob": [
-      1957.6365778096615,
-      915.3506903928746,
-      377.45160575527206,
-      511.50947090163834
+      1674.9267918557293,
+      498.73229149737284,
+      172.70044616172814,
+      302.9017503073767
     ]
   },
   "features_head": {
-    "2024-11-29T00:00:00": {
-      "Open": 115.05794284397194,
-      "High": 116.63813626015964,
-      "Low": 114.36661057906376,
-      "Close": 115.66039276123048,
-      "Volume": 11464692,
-      "amihud": 5.3830130940513406e-12,
-      "lambda": -7.407008098630884e-08,
-      "mfc": 4.92041944270802e-07,
-      "vol_zscore": -0.7599765304073905,
-      "volatility": 0.021763779740134985,
-      "ret": 0.007137933389475215,
-      "hlc_ratio": 0.019639615834482097,
-      "tod": 0.0
-    },
     "2024-12-02T00:00:00": {
       "Open": 115.0579442831246,
       "High": 117.94179824560815,
@@ -7560,6 +7545,21 @@
       "ret": 0.009767046966005832,
       "hlc_ratio": 0.02502435935835365,
       "tod": 0.0
+    },
+    "2026-12-07T00:00:00": {
+      "Open": 1124.0999755859375,
+      "High": 1131.5999755859375,
+      "Low": 1118.4000244140625,
+      "Close": 1129.800048828125,
+      "Volume": 7174767,
+      "amihud": 3.174730575310584e-13,
+      "lambda": 1.3394615194958166e-06,
+      "mfc": 4.78854706600453e-06,
+      "vol_zscore": -1.145623824296354,
+      "volatility": 0.01679305787954504,
+      "ret": 0.0025734531468932786,
+      "hlc_ratio": 0.011683440079124205,
+      "tod": 0.0
     }
   },
   "volumeProfile": [
@@ -7655,9 +7655,9 @@
     },
     {
       "price": 1130.21,
-      "volume": 45636920,
-      "buyVolume": 24293952,
-      "sellVolume": 21342968
+      "volume": 52811687,
+      "buyVolume": 29165241,
+      "sellVolume": 23646446
     },
     {
       "price": 1143.06,
@@ -7685,14 +7685,6 @@
     }
   ],
   "candles": [
-    {
-      "date": "2026-09-08",
-      "open": 1004.9,
-      "high": 1011.2,
-      "low": 1002.1,
-      "close": 1008.0,
-      "volume": 7083243
-    },
     {
       "date": "2026-09-09",
       "open": 999.0,
@@ -8164,16 +8156,17 @@
       "low": 1106.8,
       "close": 1126.9,
       "volume": 11239296
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1124.1,
+      "high": 1131.6,
+      "low": 1118.4,
+      "close": 1129.8,
+      "volume": 7174767
     }
   ],
   "bollingerBands": [
-    {
-      "date": "2026-09-08",
-      "close": 1008.0,
-      "sma": 1044.54,
-      "upper": 1087.83,
-      "lower": 1001.26
-    },
     {
       "date": "2026-09-09",
       "close": 1000.5,
@@ -8586,16 +8579,16 @@
       "sma": 1107.57,
       "upper": 1199.41,
       "lower": 1015.74
+    },
+    {
+      "date": "2026-12-07",
+      "close": 1129.8,
+      "sma": 1113.74,
+      "upper": 1192.63,
+      "lower": 1034.86
     }
   ],
   "rollingAverages": [
-    {
-      "date": "2026-09-08",
-      "close": 1008.0,
-      "ma5": 1014.86,
-      "ma20": 1044.54,
-      "ma50": 1040.72
-    },
     {
       "date": "2026-09-09",
       "close": 1000.5,
@@ -9008,14 +9001,16 @@
       "ma5": 1134.06,
       "ma20": 1107.57,
       "ma50": 1020.9
+    },
+    {
+      "date": "2026-12-07",
+      "close": 1129.8,
+      "ma5": 1127.12,
+      "ma20": 1113.74,
+      "ma50": 1023.61
     }
   ],
   "absorptionFlow": [
-    {
-      "date": "2026-09-08",
-      "buyFlow": 4732534,
-      "sellFlow": 2350708
-    },
     {
       "date": "2026-09-09",
       "buyFlow": 4359582,
@@ -9310,6 +9305,11 @@
       "date": "2026-12-04",
       "buyFlow": 7676207,
       "sellFlow": 3563088
+    },
+    {
+      "date": "2026-12-07",
+      "buyFlow": 4924509,
+      "sellFlow": 2250257
     }
   ],
   "heatmap": [
@@ -9317,277 +9317,277 @@
       "hour": 9,
       "dayOfWeek": 0,
       "value": 22,
-      "count": 6090
+      "count": 6088
     },
     {
       "hour": 10,
       "dayOfWeek": 0,
-      "value": 38,
-      "count": 6875
+      "value": 41,
+      "count": 7060
     },
     {
       "hour": 11,
       "dayOfWeek": 0,
-      "value": 47,
-      "count": 7351
+      "value": 54,
+      "count": 7684
     },
     {
       "hour": 12,
       "dayOfWeek": 0,
-      "value": 52,
-      "count": 7620
+      "value": 62,
+      "count": 8082
     },
     {
       "hour": 13,
       "dayOfWeek": 0,
-      "value": 68,
-      "count": 8389
+      "value": 84,
+      "count": 9194
     },
     {
       "hour": 14,
       "dayOfWeek": 0,
-      "value": 52,
-      "count": 7614
+      "value": 75,
+      "count": 8758
     },
     {
       "hour": 15,
       "dayOfWeek": 0,
+      "value": 60,
+      "count": 7989
+    },
+    {
+      "hour": 16,
+      "dayOfWeek": 0,
+      "value": 40,
+      "count": 6992
+    },
+    {
+      "hour": 17,
+      "dayOfWeek": 0,
+      "value": 28,
+      "count": 6402
+    },
+    {
+      "hour": 9,
+      "dayOfWeek": 1,
+      "value": 20,
+      "count": 6015
+    },
+    {
+      "hour": 10,
+      "dayOfWeek": 1,
+      "value": 42,
+      "count": 7092
+    },
+    {
+      "hour": 11,
+      "dayOfWeek": 1,
+      "value": 56,
+      "count": 7816
+    },
+    {
+      "hour": 12,
+      "dayOfWeek": 1,
+      "value": 60,
+      "count": 8001
+    },
+    {
+      "hour": 13,
+      "dayOfWeek": 1,
+      "value": 66,
+      "count": 8294
+    },
+    {
+      "hour": 14,
+      "dayOfWeek": 1,
+      "value": 64,
+      "count": 8179
+    },
+    {
+      "hour": 15,
+      "dayOfWeek": 1,
       "value": 58,
-      "count": 7907
+      "count": 7889
     },
     {
       "hour": 16,
-      "dayOfWeek": 0,
-      "value": 48,
-      "count": 7396
+      "dayOfWeek": 1,
+      "value": 49,
+      "count": 7436
     },
     {
       "hour": 17,
-      "dayOfWeek": 0,
-      "value": 24,
-      "count": 6211
+      "dayOfWeek": 1,
+      "value": 35,
+      "count": 6752
     },
     {
       "hour": 9,
-      "dayOfWeek": 1,
-      "value": 24,
-      "count": 6203
-    },
-    {
-      "hour": 10,
-      "dayOfWeek": 1,
-      "value": 31,
-      "count": 6560
-    },
-    {
-      "hour": 11,
-      "dayOfWeek": 1,
-      "value": 55,
-      "count": 7754
-    },
-    {
-      "hour": 12,
-      "dayOfWeek": 1,
-      "value": 61,
-      "count": 8036
-    },
-    {
-      "hour": 13,
-      "dayOfWeek": 1,
-      "value": 72,
-      "count": 8580
-    },
-    {
-      "hour": 14,
-      "dayOfWeek": 1,
-      "value": 65,
-      "count": 8227
-    },
-    {
-      "hour": 15,
-      "dayOfWeek": 1,
-      "value": 59,
-      "count": 7949
-    },
-    {
-      "hour": 16,
-      "dayOfWeek": 1,
-      "value": 46,
-      "count": 7322
-    },
-    {
-      "hour": 17,
-      "dayOfWeek": 1,
-      "value": 32,
-      "count": 6593
-    },
-    {
-      "hour": 9,
-      "dayOfWeek": 2,
-      "value": 19,
-      "count": 5974
-    },
-    {
-      "hour": 10,
-      "dayOfWeek": 2,
-      "value": 39,
-      "count": 6937
-    },
-    {
-      "hour": 11,
-      "dayOfWeek": 2,
-      "value": 56,
-      "count": 7788
-    },
-    {
-      "hour": 12,
-      "dayOfWeek": 2,
-      "value": 56,
-      "count": 7817
-    },
-    {
-      "hour": 13,
-      "dayOfWeek": 2,
-      "value": 91,
-      "count": 9532
-    },
-    {
-      "hour": 14,
-      "dayOfWeek": 2,
-      "value": 68,
-      "count": 8391
-    },
-    {
-      "hour": 15,
-      "dayOfWeek": 2,
-      "value": 57,
-      "count": 7853
-    },
-    {
-      "hour": 16,
-      "dayOfWeek": 2,
-      "value": 45,
-      "count": 7255
-    },
-    {
-      "hour": 17,
       "dayOfWeek": 2,
       "value": 27,
-      "count": 6369
+      "count": 6328
+    },
+    {
+      "hour": 10,
+      "dayOfWeek": 2,
+      "value": 33,
+      "count": 6644
+    },
+    {
+      "hour": 11,
+      "dayOfWeek": 2,
+      "value": 55,
+      "count": 7743
+    },
+    {
+      "hour": 12,
+      "dayOfWeek": 2,
+      "value": 65,
+      "count": 8226
+    },
+    {
+      "hour": 13,
+      "dayOfWeek": 2,
+      "value": 77,
+      "count": 8828
+    },
+    {
+      "hour": 14,
+      "dayOfWeek": 2,
+      "value": 76,
+      "count": 8809
+    },
+    {
+      "hour": 15,
+      "dayOfWeek": 2,
+      "value": 65,
+      "count": 8243
+    },
+    {
+      "hour": 16,
+      "dayOfWeek": 2,
+      "value": 48,
+      "count": 7383
+    },
+    {
+      "hour": 17,
+      "dayOfWeek": 2,
+      "value": 38,
+      "count": 6912
     },
     {
       "hour": 9,
       "dayOfWeek": 3,
-      "value": 30,
-      "count": 6520
+      "value": 21,
+      "count": 6057
     },
     {
       "hour": 10,
       "dayOfWeek": 3,
-      "value": 35,
-      "count": 6728
+      "value": 37,
+      "count": 6839
     },
     {
       "hour": 11,
       "dayOfWeek": 3,
-      "value": 50,
-      "count": 7514
+      "value": 51,
+      "count": 7541
     },
     {
       "hour": 12,
       "dayOfWeek": 3,
-      "value": 76,
-      "count": 8781
+      "value": 57,
+      "count": 7869
     },
     {
       "hour": 13,
       "dayOfWeek": 3,
-      "value": 100,
-      "count": 9991
+      "value": 71,
+      "count": 8574
     },
     {
       "hour": 14,
       "dayOfWeek": 3,
-      "value": 63,
-      "count": 8125
+      "value": 72,
+      "count": 8579
     },
     {
       "hour": 15,
       "dayOfWeek": 3,
-      "value": 65,
-      "count": 8251
+      "value": 72,
+      "count": 8601
     },
     {
       "hour": 16,
       "dayOfWeek": 3,
-      "value": 59,
-      "count": 7941
+      "value": 56,
+      "count": 7787
     },
     {
       "hour": 17,
       "dayOfWeek": 3,
-      "value": 30,
-      "count": 6479
+      "value": 31,
+      "count": 6548
     },
     {
       "hour": 9,
       "dayOfWeek": 4,
       "value": 26,
-      "count": 6302
+      "count": 6313
     },
     {
       "hour": 10,
       "dayOfWeek": 4,
-      "value": 53,
-      "count": 7633
+      "value": 54,
+      "count": 7676
     },
     {
       "hour": 11,
       "dayOfWeek": 4,
-      "value": 60,
-      "count": 8010
+      "value": 84,
+      "count": 9175
     },
     {
       "hour": 12,
       "dayOfWeek": 4,
-      "value": 70,
-      "count": 8476
+      "value": 93,
+      "count": 9663
     },
     {
       "hour": 13,
       "dayOfWeek": 4,
-      "value": 91,
-      "count": 9543
+      "value": 113,
+      "count": 10635
     },
     {
       "hour": 14,
       "dayOfWeek": 4,
-      "value": 82,
-      "count": 9077
+      "value": 90,
+      "count": 9477
     },
     {
       "hour": 15,
       "dayOfWeek": 4,
-      "value": 80,
-      "count": 8984
+      "value": 88,
+      "count": 9385
     },
     {
       "hour": 16,
       "dayOfWeek": 4,
-      "value": 49,
-      "count": 7458
+      "value": 61,
+      "count": 8054
     },
     {
       "hour": 17,
       "dayOfWeek": 4,
-      "value": 46,
-      "count": 7275
+      "value": 43,
+      "count": 7137
     }
   ],
   "histogram": [
     {
       "bin": -40.77,
-      "count": 5213,
+      "count": 5214,
       "percentage": 96.3
     },
     {
@@ -9628,354 +9628,354 @@
   ],
   "slippageSamples": [
     {
-      "timestamp": "2026-08-05",
-      "expected": 1055.0,
-      "actual": 1056.05,
-      "slippage": 0.1,
-      "volume": 8706372
+      "timestamp": "2026-08-18",
+      "expected": 1053.0,
+      "actual": 1053.79,
+      "slippage": 0.075,
+      "volume": 5583771
     },
     {
-      "timestamp": "2026-09-16",
-      "expected": 991.4,
-      "actual": 991.98,
-      "slippage": 0.058,
-      "volume": 8608608
+      "timestamp": "2026-11-17",
+      "expected": 1108.6,
+      "actual": 1108.88,
+      "slippage": 0.025,
+      "volume": 16307702
+    },
+    {
+      "timestamp": "2026-11-30",
+      "expected": 1164.5,
+      "actual": 1165.44,
+      "slippage": 0.081,
+      "volume": 14187137
+    },
+    {
+      "timestamp": "2026-10-05",
+      "expected": 958.0,
+      "actual": 958.58,
+      "slippage": 0.061,
+      "volume": 8165087
+    },
+    {
+      "timestamp": "2026-11-06",
+      "expected": 1018.5,
+      "actual": 1019.26,
+      "slippage": 0.074,
+      "volume": 15797260
     },
     {
       "timestamp": "2026-10-27",
       "expected": 945.1,
-      "actual": 945.59,
-      "slippage": 0.052,
+      "actual": 945.71,
+      "slippage": 0.065,
       "volume": 10923760
+    },
+    {
+      "timestamp": "2026-07-29",
+      "expected": 1013.7,
+      "actual": 1014.72,
+      "slippage": 0.1,
+      "volume": 4790081
+    },
+    {
+      "timestamp": "2026-08-05",
+      "expected": 1055.0,
+      "actual": 1055.73,
+      "slippage": 0.069,
+      "volume": 8706372
     },
     {
       "timestamp": "2026-10-08",
       "expected": 940.0,
-      "actual": 940.75,
-      "slippage": 0.08,
+      "actual": 940.94,
+      "slippage": 0.099,
       "volume": 7579760
     },
     {
-      "timestamp": "2026-11-09",
-      "expected": 1042.0,
-      "actual": 1042.18,
-      "slippage": 0.018,
-      "volume": 24062689
+      "timestamp": "2026-09-21",
+      "expected": 996.0,
+      "actual": 997.08,
+      "slippage": 0.108,
+      "volume": 3590054
     },
     {
-      "timestamp": "2026-08-03",
-      "expected": 1045.0,
-      "actual": 1045.71,
-      "slippage": 0.068,
-      "volume": 10488126
+      "timestamp": "2026-08-05",
+      "expected": 1055.0,
+      "actual": 1055.77,
+      "slippage": 0.073,
+      "volume": 8706372
+    },
+    {
+      "timestamp": "2026-07-24",
+      "expected": 1015.0,
+      "actual": 1015.64,
+      "slippage": 0.063,
+      "volume": 13795118
     },
     {
       "timestamp": "2026-10-01",
       "expected": 954.1,
-      "actual": 955.13,
-      "slippage": 0.108,
+      "actual": 954.82,
+      "slippage": 0.076,
       "volume": 7386565
     },
     {
-      "timestamp": "2026-11-04",
-      "expected": 979.0,
-      "actual": 979.48,
-      "slippage": 0.049,
-      "volume": 14881781
+      "timestamp": "2026-11-05",
+      "expected": 1006.4,
+      "actual": 1006.78,
+      "slippage": 0.037,
+      "volume": 25273153
     },
     {
-      "timestamp": "2026-11-09",
-      "expected": 1042.0,
-      "actual": 1042.35,
-      "slippage": 0.033,
-      "volume": 24062689
-    },
-    {
-      "timestamp": "2026-10-02",
-      "expected": 954.1,
-      "actual": 956.17,
-      "slippage": 0.217,
-      "volume": 0
-    },
-    {
-      "timestamp": "2026-11-19",
-      "expected": 1156.0,
-      "actual": 1156.11,
-      "slippage": 0.01,
-      "volume": 26524864
-    },
-    {
-      "timestamp": "2026-11-03",
-      "expected": 970.25,
-      "actual": 970.49,
-      "slippage": 0.025,
-      "volume": 27959412
-    },
-    {
-      "timestamp": "2026-09-30",
-      "expected": 959.5,
-      "actual": 960.39,
-      "slippage": 0.093,
-      "volume": 8004673
-    },
-    {
-      "timestamp": "2026-08-03",
-      "expected": 1045.0,
-      "actual": 1045.88,
-      "slippage": 0.084,
-      "volume": 10488126
+      "timestamp": "2026-08-13",
+      "expected": 1083.0,
+      "actual": 1083.75,
+      "slippage": 0.069,
+      "volume": 9502483
     },
     {
       "timestamp": "2026-10-09",
       "expected": 959.1,
-      "actual": 960.25,
-      "slippage": 0.12,
+      "actual": 960.1,
+      "slippage": 0.104,
       "volume": 6048888
     },
     {
-      "timestamp": "2026-09-29",
-      "expected": 964.7,
-      "actual": 964.95,
-      "slippage": 0.026,
-      "volume": 26742867
+      "timestamp": "2026-08-05",
+      "expected": 1055.0,
+      "actual": 1055.65,
+      "slippage": 0.061,
+      "volume": 8706372
     },
     {
-      "timestamp": "2026-07-14",
-      "expected": 1015.4,
-      "actual": 1016.4,
-      "slippage": 0.098,
-      "volume": 11561237
+      "timestamp": "2026-08-12",
+      "expected": 1082.0,
+      "actual": 1082.69,
+      "slippage": 0.064,
+      "volume": 17669105
     },
     {
-      "timestamp": "2026-09-30",
-      "expected": 959.5,
-      "actual": 960.04,
+      "timestamp": "2026-10-01",
+      "expected": 954.1,
+      "actual": 955.27,
+      "slippage": 0.122,
+      "volume": 7386565
+    },
+    {
+      "timestamp": "2026-08-20",
+      "expected": 1048.0,
+      "actual": 1048.59,
       "slippage": 0.057,
-      "volume": 8004673
+      "volume": 5879949
     },
     {
-      "timestamp": "2026-07-28",
-      "expected": 1013.2,
-      "actual": 1013.84,
-      "slippage": 0.063,
-      "volume": 9873370
-    },
-    {
-      "timestamp": "2026-10-22",
-      "expected": 970.0,
-      "actual": 970.98,
-      "slippage": 0.101,
-      "volume": 5755456
-    },
-    {
-      "timestamp": "2026-11-05",
-      "expected": 1006.4,
-      "actual": 1006.73,
-      "slippage": 0.033,
-      "volume": 25273153
-    },
-    {
-      "timestamp": "2026-11-05",
-      "expected": 1006.4,
-      "actual": 1006.48,
-      "slippage": 0.008,
-      "volume": 25273153
-    },
-    {
-      "timestamp": "2026-07-23",
-      "expected": 1012.6,
-      "actual": 1012.78,
-      "slippage": 0.018,
-      "volume": 8906742
-    },
-    {
-      "timestamp": "2026-10-23",
-      "expected": 958.6,
-      "actual": 959.3,
-      "slippage": 0.073,
-      "volume": 9733931
-    },
-    {
-      "timestamp": "2026-08-31",
-      "expected": 1060.0,
-      "actual": 1060.85,
-      "slippage": 0.08,
-      "volume": 5137433
-    },
-    {
-      "timestamp": "2026-11-16",
-      "expected": 1090.5,
-      "actual": 1091.05,
-      "slippage": 0.05,
-      "volume": 16215258
-    },
-    {
-      "timestamp": "2026-12-04",
-      "expected": 1126.9,
-      "actual": 1127.32,
-      "slippage": 0.037,
-      "volume": 11239296
-    },
-    {
-      "timestamp": "2026-07-21",
-      "expected": 1044.4,
-      "actual": 1045.06,
-      "slippage": 0.063,
-      "volume": 10513688
+      "timestamp": "2026-07-27",
+      "expected": 1020.6,
+      "actual": 1021.59,
+      "slippage": 0.097,
+      "volume": 6090840
     },
     {
       "timestamp": "2026-08-21",
       "expected": 1048.7,
-      "actual": 1049.56,
-      "slippage": 0.082,
+      "actual": 1049.51,
+      "slippage": 0.077,
       "volume": 6533266
+    },
+    {
+      "timestamp": "2026-07-20",
+      "expected": 1060.0,
+      "actual": 1060.43,
+      "slippage": 0.041,
+      "volume": 16537302
+    },
+    {
+      "timestamp": "2026-10-21",
+      "expected": 963.0,
+      "actual": 963.6,
+      "slippage": 0.062,
+      "volume": 10249390
+    },
+    {
+      "timestamp": "2026-09-03",
+      "expected": 1023.4,
+      "actual": 1023.91,
+      "slippage": 0.05,
+      "volume": 7371804
+    },
+    {
+      "timestamp": "2026-09-24",
+      "expected": 978.5,
+      "actual": 979.1,
+      "slippage": 0.061,
+      "volume": 13722768
+    },
+    {
+      "timestamp": "2026-12-07",
+      "expected": 1129.8,
+      "actual": 1130.5,
+      "slippage": 0.062,
+      "volume": 7174767
+    },
+    {
+      "timestamp": "2026-12-03",
+      "expected": 1116.0,
+      "actual": 1116.63,
+      "slippage": 0.056,
+      "volume": 9188960
+    },
+    {
+      "timestamp": "2026-11-02",
+      "expected": 987.0,
+      "actual": 987.59,
+      "slippage": 0.06,
+      "volume": 9926667
+    },
+    {
+      "timestamp": "2026-10-26",
+      "expected": 960.8,
+      "actual": 961.51,
+      "slippage": 0.073,
+      "volume": 6676961
+    },
+    {
+      "timestamp": "2026-10-14",
+      "expected": 954.9,
+      "actual": 955.41,
+      "slippage": 0.054,
+      "volume": 11380780
+    },
+    {
+      "timestamp": "2026-10-12",
+      "expected": 941.0,
+      "actual": 941.54,
+      "slippage": 0.057,
+      "volume": 9304542
+    },
+    {
+      "timestamp": "2026-09-01",
+      "expected": 1034.5,
+      "actual": 1035.28,
+      "slippage": 0.076,
+      "volume": 7604124
+    },
+    {
+      "timestamp": "2026-08-18",
+      "expected": 1053.0,
+      "actual": 1053.6,
+      "slippage": 0.057,
+      "volume": 5583771
+    },
+    {
+      "timestamp": "2026-10-21",
+      "expected": 963.0,
+      "actual": 963.46,
+      "slippage": 0.048,
+      "volume": 10249390
+    },
+    {
+      "timestamp": "2026-09-23",
+      "expected": 994.1,
+      "actual": 995.08,
+      "slippage": 0.099,
+      "volume": 4521311
+    },
+    {
+      "timestamp": "2026-11-09",
+      "expected": 1042.0,
+      "actual": 1042.79,
+      "slippage": 0.076,
+      "volume": 24062689
+    },
+    {
+      "timestamp": "2026-07-23",
+      "expected": 1012.6,
+      "actual": 1013.23,
+      "slippage": 0.063,
+      "volume": 8906742
+    },
+    {
+      "timestamp": "2026-10-06",
+      "expected": 958.75,
+      "actual": 959.39,
+      "slippage": 0.067,
+      "volume": 8202144
+    },
+    {
+      "timestamp": "2026-07-28",
+      "expected": 1013.2,
+      "actual": 1014.22,
+      "slippage": 0.101,
+      "volume": 9873370
+    },
+    {
+      "timestamp": "2026-08-31",
+      "expected": 1060.0,
+      "actual": 1061.38,
+      "slippage": 0.131,
+      "volume": 5137433
+    },
+    {
+      "timestamp": "2026-10-14",
+      "expected": 954.9,
+      "actual": 955.42,
+      "slippage": 0.054,
+      "volume": 11380780
+    },
+    {
+      "timestamp": "2026-09-16",
+      "expected": 991.4,
+      "actual": 992.07,
+      "slippage": 0.068,
+      "volume": 8608608
+    },
+    {
+      "timestamp": "2026-08-20",
+      "expected": 1048.0,
+      "actual": 1049.2,
+      "slippage": 0.114,
+      "volume": 5879949
+    },
+    {
+      "timestamp": "2026-10-08",
+      "expected": 940.0,
+      "actual": 941.12,
+      "slippage": 0.119,
+      "volume": 7579760
+    },
+    {
+      "timestamp": "2026-10-22",
+      "expected": 970.0,
+      "actual": 970.76,
+      "slippage": 0.078,
+      "volume": 5755456
     },
     {
       "timestamp": "2026-09-04",
       "expected": 1016.1,
-      "actual": 1016.76,
-      "slippage": 0.065,
+      "actual": 1017.17,
+      "slippage": 0.106,
       "volume": 6720327
     },
     {
       "timestamp": "2026-09-16",
       "expected": 991.4,
-      "actual": 992.32,
-      "slippage": 0.092,
+      "actual": 992.25,
+      "slippage": 0.086,
       "volume": 8608608
     },
     {
-      "timestamp": "2026-07-22",
-      "expected": 1025.0,
-      "actual": 1025.77,
-      "slippage": 0.075,
-      "volume": 11221647
+      "timestamp": "2026-09-18",
+      "expected": 996.2,
+      "actual": 997.33,
+      "slippage": 0.114,
+      "volume": 5699456
     },
     {
-      "timestamp": "2026-07-29",
-      "expected": 1013.7,
-      "actual": 1014.67,
-      "slippage": 0.095,
-      "volume": 4790081
-    },
-    {
-      "timestamp": "2026-07-28",
-      "expected": 1013.2,
-      "actual": 1013.76,
-      "slippage": 0.055,
-      "volume": 9873370
-    },
-    {
-      "timestamp": "2026-10-19",
-      "expected": 973.7,
-      "actual": 974.31,
-      "slippage": 0.063,
-      "volume": 15079976
-    },
-    {
-      "timestamp": "2026-11-02",
-      "expected": 987.0,
-      "actual": 987.73,
-      "slippage": 0.074,
-      "volume": 9926667
-    },
-    {
-      "timestamp": "2026-08-07",
-      "expected": 1097.2,
-      "actual": 1097.64,
-      "slippage": 0.04,
-      "volume": 29410622
-    },
-    {
-      "timestamp": "2026-10-28",
-      "expected": 956.8,
-      "actual": 957.29,
-      "slippage": 0.051,
-      "volume": 11012192
-    },
-    {
-      "timestamp": "2026-10-09",
-      "expected": 959.1,
-      "actual": 960.3,
-      "slippage": 0.125,
-      "volume": 6048888
-    },
-    {
-      "timestamp": "2026-09-02",
-      "expected": 1020.9,
-      "actual": 1021.5,
-      "slippage": 0.059,
-      "volume": 13842818
-    },
-    {
-      "timestamp": "2026-11-25",
-      "expected": 1138.15,
-      "actual": 1138.52,
-      "slippage": 0.033,
-      "volume": 11607636
-    },
-    {
-      "timestamp": "2026-10-21",
-      "expected": 963.0,
-      "actual": 963.77,
-      "slippage": 0.08,
-      "volume": 10249390
-    },
-    {
-      "timestamp": "2026-07-23",
-      "expected": 1012.6,
-      "actual": 1013.55,
-      "slippage": 0.094,
-      "volume": 8906742
-    },
-    {
-      "timestamp": "2026-12-03",
-      "expected": 1116.0,
-      "actual": 1116.85,
-      "slippage": 0.076,
-      "volume": 9188960
-    },
-    {
-      "timestamp": "2026-11-20",
-      "expected": 1165.1,
-      "actual": 1165.98,
-      "slippage": 0.076,
-      "volume": 17520251
-    },
-    {
-      "timestamp": "2026-09-11",
-      "expected": 995.7,
-      "actual": 996.78,
-      "slippage": 0.109,
-      "volume": 7771109
-    },
-    {
-      "timestamp": "2026-08-27",
-      "expected": 1042.9,
-      "actual": 1044.01,
-      "slippage": 0.107,
-      "volume": 4782522
-    },
-    {
-      "timestamp": "2026-07-15",
-      "expected": 1030.1,
-      "actual": 1030.56,
-      "slippage": 0.045,
-      "volume": 14274423
-    },
-    {
-      "timestamp": "2026-08-25",
-      "expected": 1048.0,
-      "actual": 1048.68,
-      "slippage": 0.065,
-      "volume": 9982723
-    },
-    {
-      "timestamp": "2026-11-19",
-      "expected": 1156.0,
-      "actual": 1156.37,
-      "slippage": 0.032,
-      "volume": 26524864
+      "timestamp": "2026-10-07",
+      "expected": 954.0,
+      "actual": 954.17,
+      "slippage": 0.018,
+      "volume": 12519088
     }
   ],
   "timelineEvents": [
@@ -9988,54 +9988,54 @@
   ],
   "orderbook": [
     {
-      "price": 1126.34,
-      "bidQty": 5206,
+      "price": 1129.24,
+      "bidQty": 4768,
       "askQty": 0
     },
     {
-      "price": 1127.46,
+      "price": 1130.36,
       "bidQty": 0,
-      "askQty": 5907
+      "askQty": 4266
     },
     {
-      "price": 1125.77,
-      "bidQty": 3660,
+      "price": 1128.67,
+      "bidQty": 3530,
       "askQty": 0
     },
     {
-      "price": 1128.03,
+      "price": 1130.93,
       "bidQty": 0,
-      "askQty": 3673
+      "askQty": 4687
     },
     {
-      "price": 1125.21,
-      "bidQty": 3434,
+      "price": 1128.11,
+      "bidQty": 3149,
       "askQty": 0
     },
     {
-      "price": 1128.59,
+      "price": 1131.49,
       "bidQty": 0,
-      "askQty": 2917
+      "askQty": 3326
     },
     {
-      "price": 1124.65,
-      "bidQty": 1636,
+      "price": 1127.54,
+      "bidQty": 1916,
       "askQty": 0
     },
     {
-      "price": 1129.15,
+      "price": 1132.06,
       "bidQty": 0,
-      "askQty": 1921
+      "askQty": 2013
     },
     {
-      "price": 1124.08,
-      "bidQty": 902,
+      "price": 1126.98,
+      "bidQty": 1005,
       "askQty": 0
     },
     {
-      "price": 1129.72,
+      "price": 1132.62,
       "bidQty": 0,
-      "askQty": 1094
+      "askQty": 1162
     }
   ]
 }
